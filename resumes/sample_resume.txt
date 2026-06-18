@@ -1,0 +1,23 @@
+Name: Bhodhini S
+
+Education:
+Bachelor of Computer Applications (BCA)
+
+Technical Skills:
+Python
+SQL
+Git
+HTML
+CSS
+Machine Learning Fundamentals
+Data Analysis
+Research
+
+Projects:
+Blood Bank Management System
+AI Resume Screening System
+
+Interests:
+Artificial Intelligence
+Machine Learning
+Research and Development
